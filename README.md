@@ -91,7 +91,7 @@ A BibTeX entry for LaTeX users is
 - Computing the leverage constants for LAD regression [[PDF (285 Kb)]](notes/LAD_leverage.pdf)
 
 ## Papers using india
-- Osorio, F. (2026). On the mean-shift outlier model for LAD regression. [Journal of Statistical Computation and Simulation](https://doi.org/10.1080/00949655.2026.2716387), doi: [10.1080/00949655.2026.2716387](https://doi.org/10.1080/00949655.2026.2716387)
+- Osorio, F. (2026). On the mean-shift outlier model for LAD regression. [Journal of Statistical Computation and Simulation](https://doi.org/10.1080/00949655.2026.2716387) 96 (18), 4957-4977.
 - Ogueda, A., Osorio, F. (2025). Influence diagnostics for ridge regression using the Kullback-Leibler divergence. [Statistical Papers](https://doi.org/10.1007/s00362-025-01701-1) 66, 85.
 
 ## About the Author
